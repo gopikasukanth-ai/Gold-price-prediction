@@ -50,5 +50,3 @@ The trained model predicts gold prices based on the given input data.
 BE Computer Science and Engineering
 
 Interested in Machine Learning, Python, Web Development and AI.
-
-⭐ If you like this project, don't forget to give it a star.
